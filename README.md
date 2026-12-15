@@ -1,4 +1,4 @@
 # Recu-HTML-CSS
-Recuperacio HTML i CSS
+HTML i CSS
 
 Hola
